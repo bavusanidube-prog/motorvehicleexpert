@@ -130,23 +130,7 @@
 
   <!-- Icons -->
 
-  <link
-    rel="icon"
-    href="favicon.ico"
-    sizes="any"
-  />
-
-  <link
-    rel="icon"
-    type="image/png"
-    sizes="32x32"
-    href="favicon-32x32.png"
-  />
-
-  <link
-    rel="apple-touch-icon"
-    href="apple-touch-icon.png"
-  />
+  <link rel="icon" type="image/png" href="favicon.png" />
 
   <!-- Main stylesheet -->
 
@@ -181,7 +165,7 @@
           "@id": "https://motorvehicleexpert.co.uk/car-hesitates-when-accelerating.html"
         },
         "datePublished": "2026-07-21",
-        "dateModified": "2026-07-21",
+        "dateModified": "2027-01-01",
         "inLanguage": "en-GB",
         "articleSection": [
           "Car Diagnostics",
@@ -252,7 +236,7 @@
             "name": "Why does my car hesitate when I press the accelerator?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A car may hesitate when the engine cannot produce the requested torque immediately. Common causes include weak ignition, insufficient fuel pressure, incorrect airflow measurement, intake leaks, throttle faults, turbo boost problems, exhaust restriction and mechanical engine faults."
+              "text": "Hesitation occurs when the engine cannot increase torque smoothly after the accelerator is pressed. Common causes include weak ignition, low fuel pressure, inaccurate airflow data, intake leakage, throttle faults, turbo boost problems, EGR faults and exhaust restriction. The symptom alone cannot identify the failed part. The operating condition, fault codes, live data and physical tests must be considered together."
             }
           },
           {
@@ -260,7 +244,7 @@
             "name": "Why does my car hesitate only when accelerating hard?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Hard acceleration increases ignition voltage, fuel-flow, airflow and boost demand. Marginal spark plugs, weak coils, restricted fuel delivery, boost leaks and exhaust restrictions may therefore appear only under heavy engine load."
+              "text": "Hard acceleration increases cylinder pressure, fuel demand, airflow and turbo demand. Marginal spark plugs, weak ignition coils, restricted fuel delivery, split boost hoses and exhaust restrictions may therefore appear only under heavy load. Pressure, boost and misfire data should be recorded while the fault is occurring rather than relying only on idle checks."
             }
           },
           {
@@ -268,7 +252,7 @@
             "name": "Can bad spark plugs cause acceleration hesitation?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Worn, fouled or incorrectly gapped spark plugs may fire normally at idle but misfire when cylinder pressure rises during acceleration."
+              "text": "Yes. Worn or incorrectly gapped spark plugs require more ignition voltage, especially when cylinder pressure rises under load. They may appear acceptable at idle but misfire during overtaking, hill climbing or high-gear acceleration. Plug condition, gap and specification should be checked before replacing ignition coils without evidence."
             }
           },
           {
@@ -276,7 +260,7 @@
             "name": "Can a fuel filter make a car hesitate?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A restricted fuel filter can reduce available flow and cause pressure to fall as engine demand rises. This may produce flat acceleration, surging or power loss at higher engine speed."
+              "text": "A severely restricted fuel filter can reduce fuel flow as engine demand increases. The vehicle may idle normally but become flat, surge or hesitate at higher engine speed and load. Fuel pressure and flow should be tested during the fault because a normal idle reading does not prove that the system can meet acceleration demand."
             }
           },
           {
@@ -284,7 +268,7 @@
             "name": "Can a dirty throttle body cause a flat spot?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Carbon deposits around the throttle plate can disturb low-angle airflow and cause poor initial response or low-speed hesitation. Cleaning should only be carried out after inspection confirms contamination."
+              "text": "Carbon around the throttle plate can disturb low-angle airflow and contribute to delayed low-speed response or unstable idle. Electronic actuator, position-sensor and adaptation faults can produce similar symptoms. Cleaning should be performed only when contamination is relevant, and some vehicles require a throttle relearn after the work."
             }
           },
           {
@@ -292,7 +276,7 @@
             "name": "Why does my diesel hesitate at low rpm?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Low-rpm diesel hesitation may be caused by EGR faults, low rail pressure, injector imbalance, turbo-control delay, boost leakage, airflow measurement faults or excessive intake contamination."
+              "text": "Common diesel causes include EGR valves remaining open, intake contamination, delayed turbo response, variable-vane control faults, low rail pressure and injector imbalance. The technician should compare airflow, requested and actual boost, EGR position and rail pressure during low-speed acceleration."
             }
           },
           {
@@ -300,7 +284,7 @@
             "name": "Is turbo lag the same as hesitation?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Normal turbo lag is a brief and predictable delay before boost develops. Severe flat spots, repeated surging, smoke, hissing, warning lights or limp mode indicate a fault rather than normal turbo behaviour."
+              "text": "No. Normal turbo lag is a brief and predictable delay while the turbocharger builds pressure. Fault-related hesitation is usually more pronounced or inconsistent and may be accompanied by smoke, hissing, surging, warning lights or limp mode. Requested and actual boost should be compared before deciding whether the behaviour is normal."
             }
           },
           {
@@ -308,7 +292,7 @@
             "name": "Can a car hesitate without storing fault codes?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Intermittent faults, mechanical restrictions, marginal fuel pressure, wiring problems and sensor values that remain within diagnostic thresholds may cause hesitation without storing a code."
+              "text": "Yes. The fault may be intermittent, mechanical, below the control unit's detection threshold or represented by values that remain electrically plausible even though they are inaccurate. Intake leaks, marginal fuel pressure, exhaust restriction, mechanical compression faults and heat-sensitive components can all exist without a clear stored code."
             }
           },
           {
@@ -316,7 +300,7 @@
             "name": "Why does the hesitation disappear after restarting?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Restarting may reset temporary torque limitation or limp mode. The underlying boost, throttle, fuel-pressure or sensor fault may still remain and should be diagnosed using stored codes and freeze-frame data."
+              "text": "Restarting may reset temporary torque restriction or limp mode, but it does not repair the cause. Boost deviation, throttle disagreement, fuel-pressure faults and certain sensor errors may return as soon as the original operating condition is repeated. Codes and freeze-frame information should be recorded before they are cleared."
             }
           },
           {
@@ -324,7 +308,7 @@
             "name": "Is it safe to drive with a flashing engine light?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A flashing engine management light commonly indicates severe active misfire. Reduce engine load, avoid continued acceleration and stop safely because unburned fuel can overheat and damage the catalytic converter."
+              "text": "A flashing engine management light commonly indicates active severe misfire. Continued driving can overheat and damage the catalytic converter and may cause unpredictable acceleration. Reduce load immediately, stop safely and arrange diagnosis or recovery where the misfire is severe."
             }
           },
           {
@@ -332,7 +316,7 @@
             "name": "Can hesitation cause an MOT failure?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Hesitation is not tested as a separate MOT item, but the underlying fault may cause a failure through excessive emissions, smoke, an engine warning light or a defective emissions-control system."
+              "text": "Hesitation is not a standalone MOT test item, but the underlying fault may cause failure through an engine warning light, excessive emissions, heavy smoke or defective emissions-control equipment. An MOT pass does not prove that an intermittent road-load fault has been resolved."
             }
           },
           {
@@ -340,7 +324,7 @@
             "name": "Should I buy a used car that hesitates?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A used car that hesitates should not be purchased without an independent diagnosis. The fault may be inexpensive, but it may also involve injectors, fuel pressure, a turbocharger, exhaust restriction or internal engine wear."
+              "text": "Only after the cause has been professionally diagnosed and the repair has been completed and verified. The symptom may come from a low-cost service item, but it can also indicate injectors, high-pressure fuel equipment, turbo failure, exhaust restriction or mechanical engine damage. Make the purchase conditional on an independent inspection, written diagnosis and successful cold and fully warm test drives."
             }
           }
         ]
@@ -438,7 +422,7 @@
 
       <div class="article-meta">
 
-        <span>📅 Updated July 2026</span>
+        <span>📅 Updated <time datetime="2027-01-01">1 January 2027</time></span>
 
         <span>🇬🇧 UK Diagnostics Guide</span>
 
@@ -6010,6 +5994,9 @@
         </div>
 
       </section>
+
+        </div>
+      </div>
 
     </main>
 
