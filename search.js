@@ -1,3 +1,35 @@
+/* ========================================================
+   MVE AUTOMATIC FOOTER COPYRIGHT YEAR
+   The footer-only flag leaves legacy search systems untouched.
+======================================================== */
+(() => {
+  const footerOnly = document.currentScript?.hasAttribute("data-mve-footer-only") === true;
+
+  function updateCopyrightYear() {
+    const year = new Date().getFullYear();
+
+    document.querySelectorAll("footer").forEach(footer => {
+      const walker = document.createTreeWalker(footer, NodeFilter.SHOW_TEXT);
+
+      while (walker.nextNode()) {
+        const node = walker.currentNode;
+        const updated = node.nodeValue.replace(
+          /(©\s*)\d{4}(\s+Motor Vehicle Expert\b)/g,
+          (_, before, after) => before + year + after
+        );
+        if (updated !== node.nodeValue) node.nodeValue = updated;
+      }
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", updateCopyrightYear, { once: true });
+  } else {
+    updateCopyrightYear();
+  }
+
+  if (footerOnly) return;
+
 document.addEventListener("DOMContentLoaded", () => {
 
   const input = document.getElementById("mve-search");
@@ -506,3 +538,5 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
 });
+
+})();
